@@ -1,0 +1,12 @@
+{
+  "name": "xie-xin-calligraphy-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "写心书院 · 深圳李老师书法工作室招生官网（硬笔中高考卷面提分 × 软笔江苏名家赵振五体正脉）",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

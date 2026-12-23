@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "palette": {
+    "xuanPaper": "#F5F0E6",
+    "warmIvory": "#FAF7F2",
+    "inkCharcoal": "#1F1E1C",
+    "celadonMist": "#8A9A95",
+    "cinnabarSeal": "#9E3B33"
+  },
+  "art": {
+    "hero-landscape": {
+      "id": "hero-landscape",
+      "role": "Mobile-first hero backdrop (Song-dynasty misty Jiangnan ink-wash mountains, vast upper 65% negative space on #F5F0E6 Xuan paper)",
+      "aspectRatio": "9:16",
+      "dominantBg": "#F5F0E6",
+      "width": 756,
+      "height": 1344,
+      "webp": "assets/art/hero-landscape.webp",
+      "webpBytes": 98306,
+      "webpKB": 96.0,
+      "fallbackJpg": "assets/art/hero-landscape.jpg",
+      "jpgBytes": 148654,
+      "jpgKB": 145.2
+    },
+    "scroll-divider": {
+      "id": "scroll-divider",
+      "role": "Horizontal section transition vignette (Song-dynasty mist, solitary skiff & slender plum branch on #F5F0E6 Xuan paper)",
+      "aspectRatio": "16:9",
+      "dominantBg": "#F5F0E6",
+      "width": 1344,
+      "height": 756,
+      "webp": "assets/art/scroll-divider.webp",
+      "webpBytes": 60668,
+      "webpKB": 59.2,
+      "fallbackJpg": "assets/art/scroll-divider.jpg",
+      "jpgBytes": 123837,
+      "jpgKB": 120.9
+    },
+    "exam-atmosphere": {
+      "id": "exam-atmosphere",
+      "role": "Scholar desk atmosphere editorial photo (inkstone, wolf-hair brush on celadon rest, fountain pen & ruled Xuan paper under morning bamboo shadow)",
+      "aspectRatio": "4:3",
+      "dominantBg": "#EFE7DA",
+      "width": 1152,
+      "height": 864,
+      "webp": "assets/art/exam-atmosphere.webp",
+      "webpBytes": 117626,
+      "webpKB": 114.9,
+      "fallbackJpg": "assets/art/exam-atmosphere.jpg",
+      "jpgBytes": 173040,
+      "jpgKB": 169.0
+    }
+  },
+  "audio": {
+    "id": "guqin-ambient",
+    "title": "云水松风 · 古琴清韵",
+    "description": "D宫调五声音阶古琴（散音/按音/泛音）辅以远山洞箫与檐铃，无缝循环环境雅乐",
+    "file": "assets/audio/guqin-ambient.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 46.5,
+    "seamlessLoop": true,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "bitrateKbps": 96,
+    "sizeBytes": 559023,
+    "sizeKB": 545.9,
+    "loudness": {
+      "peakDbfs": -3.44,
+      "rmsDbfs": -16.7,
+      "recommendedDefaultVolume": 0.45
+    }
+  }
+}
